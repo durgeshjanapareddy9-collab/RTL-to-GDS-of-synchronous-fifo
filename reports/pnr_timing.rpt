@@ -1,0 +1,48 @@
+****************************************
+Report : timing
+        -path_type full
+        -delay_type max
+        -max_paths 1
+        -report_by design
+Design : sync_fifo
+Version: X-2025.06-SP1
+Date   : Wed May 27 05:37:05 2026
+****************************************
+
+  Startpoint: wr_en (input port clocked by clk)
+  Endpoint: mem_reg[7][0] (rising edge-triggered flip-flop clocked by clk)
+  Mode: default
+  Corner: default
+  Scenario: default
+  Path Group: **in2reg_default**
+  Path Type: max
+
+  Point                                            Incr      Path  
+  ------------------------------------------------------------------------
+  clock clk (rise edge)                            0.00      0.00
+  clock network delay (propagated)                 0.03      0.03
+  input external delay                             2.00      2.03 r
+  wr_en (in)                                       0.00      2.03 r
+  U177/Y (NAND2X0_RVT)                             0.03      2.06 f
+  U178/Y (INVX0_RVT)                               0.05      2.12 r
+  U179/Y (NAND3X0_RVT)                             0.04      2.15 f
+  U180/Y (INVX0_RVT)                               0.03      2.19 r
+  U181/Y (NAND3X0_RVT)                             0.05      2.23 f
+  HFSINV_229_1/Y (INVX0_RVT)                       0.07      2.30 r
+  U182/Y (AO22X1_RVT)                              0.06      2.36 r
+  mem_reg[7][0]/D (DFFX1_RVT)                      0.00      2.36 r
+  data arrival time                                          2.36
+
+  clock clk (rise edge)                           10.00     10.00
+  clock network delay (propagated)                 0.04     10.04
+  mem_reg[7][0]/CLK (DFFX1_RVT)                    0.00     10.04 r
+  library setup time                              -0.02     10.02
+  data required time                                        10.02
+  ------------------------------------------------------------------------
+  data required time                                        10.02
+  data arrival time                                         -2.36
+  ------------------------------------------------------------------------
+  slack (MET)                                                7.66
+
+
+1

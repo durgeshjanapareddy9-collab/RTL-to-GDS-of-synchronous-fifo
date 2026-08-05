@@ -1,0 +1,58 @@
+ 
+****************************************
+Report : power
+        -analysis_effort low
+Design : sync_fifo
+Version: X-2025.06-SP2
+Date   : Wed May 27 02:49:19 2026
+****************************************
+
+
+Library(s) Used:
+
+    saed32rvt_tt0p78vn40c (File: /home/24bec016/RTL2GDSII_template/ref/lib/stdcell_rvt/saed32rvt_tt0p78vn40c.db)
+
+
+Operating Conditions: tt0p78vn40c   Library: saed32rvt_tt0p78vn40c
+Wire Load Model Mode: enclosed
+
+Design        Wire Load Model            Library
+------------------------------------------------
+sync_fifo              8000              saed32rvt_tt0p78vn40c
+
+
+Global Operating Voltage = 0.78 
+Power-specific unit information :
+    Voltage Units = 1V
+    Capacitance Units = 1.000000ff
+    Time Units = 1ns
+    Dynamic Power Units = 1uW    (derived from V,C,T units)
+    Leakage Power Units = 1pW
+
+
+Attributes
+----------
+i - Including register clock pin internal power
+
+
+  Cell Internal Power  =  31.1201 uW   (97%)
+  Net Switching Power  = 801.0039 nW    (3%)
+                         ---------
+Total Dynamic Power    =  31.9211 uW  (100%)
+
+Cell Leakage Power     =   2.1542 uW
+
+
+                 Internal         Switching           Leakage            Total
+Power Group      Power            Power               Power              Power   (   %    )  Attrs
+--------------------------------------------------------------------------------------------------
+io_pad             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+memory             0.0000            0.0000            0.0000            0.0000  (   0.00%)
+black_box          0.0000            0.0000            0.0000            0.0000  (   0.00%)
+clock_network     29.8004            0.0000            0.0000           29.8004  (  87.45%)  i
+register           0.4971            0.1552        1.6576e+06            2.3099  (   6.78%)
+sequential         0.0000            0.0000            0.0000            0.0000  (   0.00%)
+combinational      0.8225            0.6458        4.9655e+05            1.9649  (   5.77%)
+--------------------------------------------------------------------------------------------------
+Total             31.1201 uW         0.8010 uW     2.1542e+06 pW        34.0753 uW
+1

@@ -1,0 +1,97 @@
+GNU gdb (GDB) Rocky Linux 8.2-20.el8.0.1
+Copyright (C) 2018 Free Software Foundation, Inc.
+License GPLv3+: GNU GPL version 3 or later <http://gnu.org/licenses/gpl.html>
+This is free software: you are free to change and redistribute it.
+There is NO WARRANTY, to the extent permitted by law.
+Type "show copying" and "show warranty" for details.
+This GDB was configured as "x86_64-redhat-linux-gnu".
+Type "show configuration" for configuration details.
+For bug reporting instructions, please see:
+<http://www.gnu.org/software/gdb/bugs/>.
+Find the GDB manual and other documentation resources online at:
+    <http://www.gnu.org/software/gdb/documentation/>.
+
+For help, type "help".
+Type "apropos word" to search for commands related to "word".
+Attaching to process 2508604
+[New LWP 2508605]
+[New LWP 2508625]
+[New LWP 2508642]
+[New LWP 2508643]
+[New LWP 2508644]
+[New LWP 2508645]
+[New LWP 2508646]
+[New LWP 2508654]
+[New LWP 2508655]
+[New LWP 2508656]
+[New LWP 2508657]
+[New LWP 2508658]
+[New LWP 2508659]
+[New LWP 2508660]
+[New LWP 2508661]
+[New LWP 2508662]
+[New LWP 2508663]
+[New LWP 2508664]
+[New LWP 2508665]
+[New LWP 2508666]
+[New LWP 2508667]
+[New LWP 2508668]
+[New LWP 2508669]
+[New LWP 2508670]
+[New LWP 2508671]
+[New LWP 2508672]
+[New LWP 2508673]
+[New LWP 2508674]
+[New LWP 2508675]
+[New LWP 2508676]
+[New LWP 2508677]
+[New LWP 2508678]
+[New LWP 2508679]
+[New LWP 2508680]
+[New LWP 2508681]
+[New LWP 2508682]
+[New LWP 2508683]
+[New LWP 2508684]
+[New LWP 2508685]
+[New LWP 2508686]
+[New LWP 2508687]
+[New LWP 2508688]
+[New LWP 2508689]
+[New LWP 2508690]
+[New LWP 2508691]
+[New LWP 2508692]
+[New LWP 2508693]
+[New LWP 2508694]
+[New LWP 2508695]
+[New LWP 2508696]
+[New LWP 2508697]
+[New LWP 2508698]
+[New LWP 2508699]
+[New LWP 2508700]
+[New LWP 2508701]
+[New LWP 2508702]
+[New LWP 2508703]
+[New LWP 2508704]
+[New LWP 2508705]
+[New LWP 2508706]
+[New LWP 2508707]
+[New LWP 2508708]
+[New LWP 2508709]
+[New LWP 2508710]
+[New LWP 2508711]
+[New LWP 2508712]
+[New LWP 2508713]
+[New LWP 2508714]
+[New LWP 2508715]
+[New LWP 2508716]
+[New LWP 2508717]
+[New LWP 2508718]
+[New LWP 2508719]
+[New LWP 2508720]
+[New LWP 2509923]
+[New LWP 2510034]
+[Thread debugging using libthread_db enabled]
+Using host libthread_db library "/lib64/libthread_db.so.1".
+0x00007f5c13373c52 in waitpid () from /lib64/libc.so.6
+Missing separate debuginfos, use: yum debuginfo-install alsa-lib-1.2.10-2.el8.x86_64 bzip2-libs-1.0.6-26.el8.x86_64 cyrus-sasl-lib-2.1.27-6.el8_5.x86_64 dbus-libs-1.12.8-26.el8.x86_64 expat-2.5.0-1.el8_10.x86_64 glib2-2.56.4-164.el8.x86_64 glibc-2.28-251.el8_10.34.x86_64 gmp-6.1.2-12.el8.x86_64 gnutls-3.6.16-8.el8_10.2.x86_64 graphite2-1.3.10-10.el8.x86_64 jbigkit-libs-2.1-14.el8.x86_64 keyutils-libs-1.5.10-9.el8.x86_64 krb5-libs-1.18.2-27.el8_10.x86_64 libICE-1.0.9-15.el8.x86_64 libX11-1.6.8-8.el8.x86_64 libX11-xcb-1.6.8-8.el8.x86_64 libXau-1.0.9-3.el8.x86_64 libXcomposite-0.4.4-14.el8.x86_64 libXcursor-1.1.15-3.el8.x86_64 libXdamage-1.1.4-14.el8.x86_64 libXext-1.3.4-1.el8.x86_64 libXfixes-5.0.3-7.el8.x86_64 libXft-2.3.3-1.el8.x86_64 libXi-1.7.10-1.el8.x86_64 libXrandr-1.5.2-1.el8.x86_64 libXrender-0.9.10-7.el8.x86_64 libXtst-1.2.3-7.el8.x86_64 libblkid-2.32.1-46.el8.x86_64 libcom_err-1.45.6-5.el8.x86_64 libgcrypt-1.8.5-7.el8_6.x86_64 libmount-2.32.1-46.el8.x86_64 libselinux-2.9-8.el8.x86_64 libtasn1-4.13-4.el8_7.x86_64 libunistring-0.9.9-3.el8.x86_64 libuuid-2.32.1-46.el8.x86_64 libxcrypt-4.1.1-6.el8.x86_64 lz4-libs-1.8.3-3.el8_4.x86_64 nettle-3.4.1-7.el8.x86_64 nspr-4.36.0-2.el8_10.x86_64 nss-3.112.0-4.el8_10.x86_64 nss-util-3.112.0-4.el8_10.x86_64 pciutils-libs-3.7.0-3.el8.x86_64 pcre-8.42-6.el8.x86_64 sqlite-libs-3.26.0-19.el8_9.x86_64 sssd-client-2.9.4-3.el8_10.x86_64 systemd-libs-239-82.el8.x86_64
+(gdb) [Inferior 1 (process 2508604) detached]

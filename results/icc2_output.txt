@@ -1,0 +1,38 @@
+ 
+                              IC Compiler II (TM)
+
+                Version X-2025.06-SP1 for linux64 - Aug 01, 2025
+                            Base build date 7/7/2025
+
+                    Copyright (c) 1988 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Information: Term was not able to be set up using xterm-256color . Using "xterm" by default instead. (CLE-10)
+icc2_shell> open_lib sync_fifo_lib
+Error: File 'sync_fifo_lib' cannot be found using search_path of: '. .'. (FILE-002)
+Error: problem in open_lib
+        Use error_info for more info. (CMD-013)
+icc2_shell> open_block sync_fifo
+Error: Library '' is not found. (LIB-011)
+icc2_shell> read_def ../results/sync_fifo.def
+Error: Current block is not defined. (DES-001)
+icc2_shell> exit
+Maximum memory usage for this session: 369.06 MB
+Maximum memory usage for this session including child processes: 369.06 MB
+CPU usage for this session:      7 seconds (  0.00 hours)
+Elapsed time for this session:    170 seconds (  0.05 hours)
+Thank you for using IC Compiler II.
+

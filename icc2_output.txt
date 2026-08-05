@@ -1,0 +1,115 @@
+ 
+                              IC Compiler II (TM)
+
+                Version X-2025.06-SP1 for linux64 - Aug 01, 2025
+                            Base build date 7/7/2025
+
+                    Copyright (c) 1988 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+
+Information: Term was not able to be set up using xterm-256color . Using "xterm" by default instead. (CLE-10)
+
+Illegal instruction encountered.
+
+Stack trace for crashing thread
+-------------------------------
+SNPSee_72fe6ee5e6adf88ac107a01d196ffb8ed40842348ffb0f8b+36
+SNPSee_9ea8dbbd5e74784445edf9ed12a0bc4777b489dcaefdb88f6aa47f4097fccf5e+156
+SNPSee_9ea8dbbd5e74784484d3cce2fced02c05a3783bc3b9f8fad49ba3bacacc1ac73ecf347a38534d06f+2069
+funlockfile+80
+void std::vector<std::pair<network::mojom::CSPDirectiveName, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<network::mojom::CSPDirectiveName, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >::_M_realloc_insert<network::mojom::CSPDirectiveName&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&>(__gnu_cxx::__normal_iterator<std::pair<network::mojom::CSPDirectiveName, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >*, std::vector<std::pair<network::mojom::CSPDirectiveName, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > >, std::allocator<std::pair<network::mojom::CSPDirectiveName, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > > >, network::mojom::CSPDirectiveName&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&)+73881
+std::_Rb_tree_iterator<std::pair<int const, int> > std::_Rb_tree<int, std::pair<int const, int>, std::_Select1st<std::pair<int const, int> >, std::less<int>, std::allocator<std::pair<int const, int> > >::_M_emplace_hint_unique<std::piecewise_construct_t const&, std::tuple<int&&>, std::tuple<> >(std::_Rb_tree_const_iterator<std::pair<int const, int> >, std::piecewise_construct_t const&, std::tuple<int&&>&&, std::tuple<>&&)+155481
+bool WTF::IsCharacterAllowedInBase<16>(unsigned short)+201027
+bool WTF::IsCharacterAllowedInBase<16>(unsigned short)+202581
+std::_Rb_tree_iterator<std::pair<int const, int> > std::_Rb_tree<int, std::pair<int const, int>, std::_Select1st<std::pair<int const, int> >, std::less<int>, std::allocator<std::pair<int const, int> > >::_M_emplace_hint_unique<std::piecewise_construct_t const&, std::tuple<int&&>, std::tuple<> >(std::_Rb_tree_const_iterator<std::pair<int const, int> >, std::piecewise_construct_t const&, std::tuple<int&&>&&, std::tuple<>&&)+164188
+std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_erase(__gnu_cxx::__normal_iterator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >)+14666
+std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > >::_M_erase(__gnu_cxx::__normal_iterator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >*, std::vector<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >, std::allocator<std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > > > >)+21284
+QWebEnginePage::qt_metacall(QMetaObject::Call, int, void**)+2953
+QWebEnginePage::setVisible(bool)+5881
+QWebEnginePage::QWebEnginePage(QObject*)+53
+SNPSee_1dde0936d5d0d1454518d748f9e81c7b687c30294afd369f6be6d0c33088557d8c2784830bcc4232+905
+SNPSee_1dde0936d5d0d145a72dbe077cb0f1202a08af126eb8cea4e9290ef2e0978550acbde2fb4c76fd29bab908702323b7f1+40
+SNPSee_bf7a3e0a99efaacc7322d1fe0fa9efd6afe374a95abd461fb50069eb01aa243b695f781af4b39c48ac56c6bffe69c8aaca15e6706664c2d1f8cbe4df59542ef5b366119a5cf73c99c70ef3801ed9e8e976e0a8876c81020e+66
+SNPSee_9145e3a018f05f9bf13989742cc629a7034af5eb89c3342bb0fd33d15f90f3cd76db48de7aebf53d+223
+SNPSee_8fcfa7bb9bebbf0759dd18e10269ee74942b1bdb08789bb4ab3dfdbb51d348b6+637
+SNPSee_aee1da5aa2f0a998b130545b7811741d718998a8c2c7c784a6d347899f6568a158611128a599f4d0+25
+SNPSee_6b859ce2a0faf815437cfd38ce2a1ef4eaea9dce9f0b0755aeab5f8bd178c33c+43
+SNPSee_6b859ce2a0faf815437cfd38ce2a1ef4b88c754591f0abfd29f503895db50ae1+220
+SNPSee_6b859ce2a0faf815437cfd38ce2a1ef4e7665cb5fb0040503492b40d1cd419cd9d0cae8146734862dab36c32b88ff561+46
+SNPSee_29fefef9d486a9ac9008f023c7d4eb9e7b0b45bdfc1678ffe26a6b9374babf8ffd7dc3d2a28daab3540c0f7ca6760197f1d1796b19ed0604ebcb23de6fcdfa7d+1054
+SNPSee_b33c09d91ce56faf32f307b3d0d7bfe6a81ece2db4e646fc7bfea8b89aa8d21c72b1b5fed030f4a7deda4e3278b32b4526a3d89237fa738f85fb51d28c1446d9b729f7d279808157+1713
+SNPSee_18ae1188a5a6482452f3b67abbc891010269f13ce0e30d67+3469
+SNPSee_57415c5b07ec5e8b8118f96e6212a2c42c69fd3f49376c0d+134
+SNPSee_1ac40924fdff8310f5184d6eb67c5798036a89169a27d790+71
+SNPSee_eb883b8643ac3618e46fbd7d90d84cd1d9cf41f1ea1de2433ad64196cf3fcc2ce0cf4135a98ecf06+676
+SNPSee_848f53926cc7d21a0b1a0e3cec9d3ef0fade49e8076b6941f54aff316e14f927b644702cfb0cd93e03cdb81e6e95e6bea5ff3ea8f132ce6be11354cb9f634ca8ed9a73be0a6d83586ed64e9de7bd9a5c+168
+SNPSee_848f53926cc7d21a0b1a0e3cec9d3ef03d79fae4f741b2beb1d9e61bc8469679467712e699595aba26463d97eba60e22e02b598c8b482ec2d9046bfa95f0f185+598
+SNPSee_3734c75b6df15445263e41e202c21d357530f1002cf0b24d09b1487aa013d26f835ff7ccd94ffb63758abf28604ccf68+2904
+SNPSee_3734c75b6df15445263e41e202c21d357530f1002cf0b24ddc44ac444ffd24dab81817742939461558b86efc9882e060f5cf6799b4197ba760a948a9120b34f41acf4fa4287f35e8+168
+SNPSee_3734c75b6df15445263e41e202c21d357530f1002cf0b24d198741dbd99eb01272a55ba76ee2abd7563348609c8b2952ab7d3e71c5dc81c718aa12a98dfae9b5630d0c2fda34916be6c498847f4129e9a5f1fbcdd8c6a901+1101
+SNPSee_aff41e3fd648f80d74971b3019f41757297a4d4b7f3898916a2e28d6617da635227f1629a16f989078f58bd5e31063e6711a9266d87100a4cf48cbfb1a1d06d0a29c8560a7949d5a+66
+SNPSee_aff41e3fd648f80d74971b3019f4175743dfc105f11ea424df9cd12e14f150831778d3d2d5a874a72f9ec4f788877ca25a9b6227cc871628+57
+QObject::setProperty(char const*, QVariant const&)+5548
+QWidget::event(QEvent*)+376
+QApplicationPrivate::notify_helper(QObject*, QEvent*)+129
+QApplication::notify(QObject*, QEvent*)+5594
+SNPSee_9886f32bf8214536ec9f95d3ed3c7f5e64ba1872850550598ca741cdfb68659679bafee2b9707c59+48
+QCoreApplication::notifyInternal2(QObject*, QEvent*)+248
+QApplicationPrivate::sendMouseEvent(QWidget*, QMouseEvent*, QWidget*, QWidget*, QWidget**, QPointer<QWidget>&, bool, bool)+437
+QDesktopWidget::qt_metacall(QMetaObject::Call, int, void**)+12302
+QDesktopWidget::qt_metacall(QMetaObject::Call, int, void**)+25819
+QApplicationPrivate::notify_helper(QObject*, QEvent*)+129
+SNPSee_9886f32bf8214536ec9f95d3ed3c7f5e64ba1872850550598ca741cdfb68659679bafee2b9707c59+48
+QCoreApplication::notifyInternal2(QObject*, QEvent*)+248
+QGuiApplicationPrivate::processMouseEvent(QWindowSystemInterfacePrivate::MouseEvent*)+2195
+QWindowSystemInterface::sendWindowSystemEvents(QFlags<QEventLoop::ProcessEventsFlag>)+172
+QXcbNativeInterface::qt_metacall(QMetaObject::Call, int, void**)+27757
+SNPSee_80051c3e017cbcc0e527ada7eaf06b628ebb3290689b73b98b5c8979b8a944fddf301789f3c04ee9e18e02a6e8dc8c8cc8d90585d03a00ea2c8799e295df6dd58edeea89405a17bcdadbde37f16eda3e+181
+SNPSee_cf98e994a81a3699f563cc87d9a119de+225
+SNPSee_80051c3e017cbcc0e527ada7eaf06b628ebb3290689b73b98b5c8979b8a944fddf301789f3c04ee9e18e02a6e8dc8c8cc8d90585d03a00ea2c8799e295df6dd58edeea89405a17bcdadbde37f16eda3e+864
+QEventLoop::exec(QFlags<QEventLoop::ProcessEventsFlag>)+299
+QCoreApplication::exec()+160
+SNPSee_b81f4656f0d7d3ca1b0bca755b60caea2cb50375ef5e9df280c2a7ba1e2ca19f7750e3d580600edd04a01dc4363d697fcd6b18c4d0ab558c+507
+SNPSee_b3a63ca9beb66366a2beecdfa325f5f850e37c16b964335ba934f8a7afefeaf1+917
+SNPSee_6188b3f9a7e769c7eb2dc22ab181ff5c0260e7bf3c6e6c5b6dd310362dd3e58b19a33122e2a80c1014bca5a076370ba0686492d474ef148ca36ababef5945158a888f7e536545dec88d039942c447aad829ec3c9a13ccf1352c7f068f1dc0d713b949058f841385ce96831542394be36f2ec7e463409336ff9646fa385cc5a553529ff78d8277054cb68eca1e74b2650bc52a0a187546145fe12efa21abc06a8+19387
+main+4086
+__libc_start_main+229
+SNPSee_d06eed713327be76+41
+
+A detailed stack trace has been captured in /home/24bec016/sync_fifo_rtl2gds/Synopsys_stack_trace_2508604.txt.
+
+The tool has just encountered a fatal error:
+
+If you encountered this fatal error when using the most recent
+Synopsys release, submit the above stack trace and a test case that
+reproduces the problem to the Synopsys Support Center by using
+Enter A Call at http://solvnet.synopsys.com/EnterACall.
+
+* For information about the latest software releases, go to the Synopsys
+  SolvNet Release Library at http://solvnet.synopsys.com/ReleaseLibrary.
+
+* For information about required Operating System patches, go to
+  http://www.synopsys.com/support
+
+
+Fatal: Internal system error, cannot recover.
+Error code=4
+CPU time=29
+
+Release = 'X-2025.06-SP1'  Architecture = 'linux64'  Program = 'IC Compiler II'
+Exec = '/nfsTOOLS/synopsys/icc2/X-2025.06-SP1/linux64/nwtn/bin/dgcom_exec'
+
+'1425412197 140034692872592 140033574196649'
