@@ -133,18 +133,8 @@ Values below are taken from generated reports currently present in this folder.
 - `pnr_power.rpt` includes multiple `POW-046` extrapolation warnings; interpret power numbers carefully.
 - The repository currently contains many generated logs (including crash traces and license/debug logs). For a cleaner Git repo, consider adding a `.gitignore` and excluding bulky/generated artifacts.
 
-## 7) Suggested Minimal Commit Set
 
-If uploading this project to GitHub for review/portfolio, a clean set is:
-
-- Keep source and flow scripts:
-  - `rtl/`, `sim/tb_sync_fifo.v`, `synth/synth.tcl`, `pnr/*.tcl`
-- Keep essential reports and signoff artifacts:
-  - selected files from `reports/` and `results/`
-- Exclude transient artifacts:
-  - `sim/simv*`, `sim/csrc/`, `*.log`, `flex*.log`, `*_stack_trace_*.txt`, `crte_*.txt`
-
-## 8) Authoring Context
+## 7) Authoring Context
 
 Generated and verified using:
 
